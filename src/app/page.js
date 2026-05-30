@@ -1,5 +1,5 @@
 export default function Home() {
   return (
-    <> .. Content from the main page </>
+    <h2> .. Content from the main page </h2>
   );
 }
